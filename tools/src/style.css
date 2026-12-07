@@ -146,7 +146,7 @@ h2{font-size:clamp(40px,7.4vw,112px);letter-spacing:-.025em;text-wrap:balance}
 .step p{margin:0;color:var(--am);max-width:20em}
 .free{margin:44px 0 0;font-weight:600}
 
-/* WhatsApp sistemi */
+/* WhatsApp Hızlı Yanıt Sistemi */
 .ticks{list-style:none;margin:34px 0 40px;padding:0;display:grid;gap:12px}
 .ticks li{position:relative;padding-left:40px;font-weight:600}
 .ticks li::before{content:"";position:absolute;left:0;top:.2em;width:24px;height:24px;border-radius:50%;background:var(--am)}
@@ -173,6 +173,61 @@ h2{font-size:clamp(40px,7.4vw,112px);letter-spacing:-.025em;text-wrap:balance}
 @keyframes dot{0%,60%,100%{transform:translateY(0);opacity:.4}30%{transform:translateY(-6px);opacity:1}}
 .chat .show{opacity:1;transform:none}
 .phone__note{margin:14px 0 0;text-align:center;font-size:14px;color:var(--am)}
+
+/* ürünler: sekmeler ve paneller */
+.tabs{display:flex;flex-wrap:wrap;gap:12px;margin-top:48px}
+.tab{font:inherit;font-weight:700;font-size:17px;color:var(--w);background:transparent;border:0;border-radius:999px;padding:14px 26px;min-height:52px;cursor:pointer;box-shadow:inset 0 0 0 2px var(--am);transition:background .3s,color .3s,box-shadow .3s}
+.tab:hover{background:rgba(175,225,251,.18)}
+.tab[aria-selected="true"]{background:var(--am);color:var(--kl);box-shadow:none}
+html:not(.js) .tabs{display:none}
+.js .panel:not(.is-on){display:none}
+.panel{margin-top:64px;scroll-margin-top:100px}
+.panel:focus-visible{outline-offset:12px}
+.panel.is-on{animation:pin .55s var(--ease)}
+@keyframes pin{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+html:not(.js) .panel+.panel{margin-top:120px}
+.pt{font-size:clamp(34px,5.6vw,84px);letter-spacing:-.025em;text-wrap:balance}
+.pblock{margin-top:72px}
+.sh{margin:0 0 28px;font-family:var(--display);font-size:clamp(26px,2.8vw,38px);line-height:1.05;font-variation-settings:"wght" 800,"wdth" 90}
+.who{margin:28px 0 0;max-width:40em}
+.who b{font-weight:700}
+.pnote{margin:28px 0 0;font-weight:700}
+.cta{display:flex;align-items:center;gap:20px 36px;flex-wrap:wrap;margin-top:72px;padding-top:40px;border-top:2px solid rgba(175,225,251,.35)}
+.cta__n{font-family:var(--display);font-size:clamp(22px,2.6vw,34px);font-variation-settings:"wght" 600,"wdth" 95;text-decoration:none;background:linear-gradient(var(--am),var(--am)) 0 100%/100% 3px no-repeat;padding-bottom:6px;transition:background-size .4s var(--ease),color .3s}
+.cta__n:hover{background-size:100% 100%;color:var(--kl)}
+
+/* sorun → çözüm kartları */
+.pairs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.pair{background:var(--kl);color:var(--w);border-radius:24px;padding:30px 32px}
+.pair span{display:block;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--am);margin-bottom:10px;font-weight:600}
+.pair p{margin:0}
+.pair__p{padding-bottom:20px;border-bottom:2px solid rgba(175,225,251,.3)}
+.pair__p p{font-weight:700;font-size:clamp(19px,1.8vw,23px);line-height:1.3}
+.pair__s{padding-top:20px}
+.pair__s span::before{content:"→ "}
+.pair__s p{color:var(--am)}
+
+/* nasıl işler */
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,1fr);gap:16px;counter-reset:ak}
+.flow li{counter-increment:ak;border-top:2px solid rgba(175,225,251,.4);padding:18px 0 4px}
+.flow li::before{content:counter(ak,decimal-leading-zero);display:block;font-family:var(--display);font-size:clamp(36px,3.4vw,52px);line-height:1;font-variation-settings:"wght" 250,"wdth" 125;color:var(--am);margin-bottom:12px}
+.flow b{display:block;font-weight:700;line-height:1.25}
+.flow span{display:block;margin-top:6px;font-size:15px;color:var(--am)}
+
+/* hizmet paketi */
+.pkgs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pkg{background:var(--kl);color:var(--w);border-radius:24px;padding:32px}
+.pkg h5,.opt h5{margin:0;font-family:var(--display);font-size:clamp(24px,2.6vw,34px);line-height:1.05;font-variation-settings:"wght" 800,"wdth" 90}
+.dots{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:10px}
+.dots li{position:relative;padding-left:22px;color:var(--am)}
+.dots li::before{content:"";position:absolute;left:0;top:.58em;width:8px;height:8px;border-radius:50%;background:var(--am)}
+.ticks--2{grid-template-columns:1fr 1fr;gap:16px 48px;margin:0;max-width:60em}
+
+/* web tasarım: iki seçenek, süreç */
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.opt{background:var(--kl);color:var(--w);border-radius:24px;padding:32px}
+.opt p{margin:14px 0 0;color:var(--am)}
+.steps--in{margin-top:0}
 
 /* Zihni Selvi kimdir */
 .about{display:grid;grid-template-columns:minmax(220px,.62fr) 1.4fr;gap:clamp(36px,6vw,96px);align-items:start;margin-top:56px}
@@ -236,10 +291,13 @@ h2{font-size:clamp(40px,7.4vw,112px);letter-spacing:-.025em;text-wrap:balance}
 .js .eyebrow.rv.in::after{transform:none}
 
 /* mobil */
-@media (max-width:1100px){.steps{grid-template-columns:1fr 1fr}.nav{gap:18px}.nav a{font-size:15px}}
+@media (max-width:1100px){.steps{grid-template-columns:1fr 1fr}.nav{gap:18px}.nav a{font-size:15px}.flow{grid-template-columns:repeat(4,1fr)}.pkgs{grid-template-columns:1fr 1fr}}
 @media (max-width:900px){
   .split,.about{grid-template-columns:1fr}
-  .pillars,.contact,.timeline,.steps{grid-template-columns:1fr}
+  .pillars,.contact,.timeline,.steps,.pairs,.pkgs,.opts,.ticks--2{grid-template-columns:1fr}
+  .flow{grid-template-columns:1fr 1fr}
+  .panel{margin-top:48px}
+  .pblock{margin-top:56px}
   .portrait{max-width:260px;margin:0 auto}
   .row{grid-template-columns:1fr 64px;padding:34px 0}
   .row p{grid-column:1 / 2}
@@ -258,12 +316,18 @@ h2{font-size:clamp(40px,7.4vw,112px);letter-spacing:-.025em;text-wrap:balance}
 }
 @media (max-width:520px){
   .w--line{-webkit-text-stroke-width:1.5px}
+  .tabs{flex-direction:column}
+  .tab{text-align:left;width:100%}
+  .flow{grid-template-columns:1fr}
+  .pair,.pkg,.opt{padding:24px}
+  .cta .btn--lg{width:100%;justify-content:center}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .band__t{animation:none}
   .pulse__dot{animation:none}
   .js .rv{transform:none}
+  .panel.is-on{animation:none}
   .js .hero__h .w{transition-duration:.5s}
   .brand:hover .brand__mark,.btn:hover::after{transform:none}
 }

@@ -80,7 +80,7 @@
     <nav id="nav" class="nav" aria-label="Ana menü">
       <a href="#hizmetler"><span>Hizmetler</span></a>
       <a href="#nasil"><span>Nasıl çalışıyorum?</span></a>
-      <a href="#sistem"><span>WhatsApp sistemi</span></a>
+      <a href="#urunler"><span>Ürünlerimiz</span></a>
       <a href="#kimdir"><span>Zihni Selvi</span></a>
       <a href="#yaklasim"><span>Yaklaşım</span></a>
       <a class="btn btn--sm" href="#iletisim">İletişim</a>
@@ -184,34 +184,157 @@
     </div>
   </section>
 
-  <!-- WHATSAPP SİSTEMİ -->
-  <section class="s s--mid" id="sistem">
-    <div class="wrap split">
-      <div>
-        <p class="eyebrow rv">Başlangıç ürünümüz</p>
-        <h2 class="rv"><span class="t-bold">WhatsApp</span><br><span class="t-thin">Hızlı Yanıt Sistemi</span></h2>
-        <p class="lead rv">Müşterinin WhatsApp'tan sorduğu fiyata, sizin fiyat listenizle yanıt veren bir sistem. Matbaa ve reklam işletmeleri için demo olarak kurdum; nasıl çalıştığını size gösterebilirim.</p>
-        <ul class="ticks rv">
-          <li>Sizin fiyat listenizle yanıt verir</li>
-          <li>Onay beklemeden, hemen otomatik yanıt gönderir</li>
-          <li>Müşteri beklemez, siz işinize bakarsınız</li>
-        </ul>
-        <div class="actions rv" style="margin-top:0">
-          <a class="btn btn--light" href="https://zihinselvi.github.io/fiyat-botu/" rel="noopener">Sistemi inceleyin</a>
-          <a class="btn btn--ghost" href="https://wa.me/905332218961?text=Merhaba%2C%20WhatsApp%20H%C4%B1zl%C4%B1%20Yan%C4%B1t%20Sistemi%20i%C3%A7in%20demo%20istiyorum." rel="noopener">Demo isteyin</a>
-        </div>
+  <!-- ÜRÜNLERİMİZ -->
+  <section class="s s--mid" id="urunler">
+    <div class="wrap">
+      <p class="eyebrow rv">Üç ürün</p>
+      <h2 class="rv"><span class="t-bold">Ürünlerimiz</span></h2>
+
+      <div class="tabs rv" role="tablist" aria-label="Ürünlerimiz">
+        <button class="tab" type="button" role="tab" id="tab-yanit" aria-controls="urun-yanit" aria-selected="true">Hızlı Yanıt Sistemi</button>
+        <button class="tab" type="button" role="tab" id="tab-emlak" aria-controls="urun-emlak" aria-selected="false" tabindex="-1">Müşteri Huni Sistemi</button>
+        <button class="tab" type="button" role="tab" id="tab-web" aria-controls="urun-web" aria-selected="false" tabindex="-1">Web Tasarım</button>
       </div>
-      <div class="phonewrap rv">
-        <p class="phone__cap">Örnek akış</p>
-        <div class="phone" id="phone" role="img" aria-label="Örnek akış: müşteri fiyat sorar, sistem fiyat listesinden onay beklemeden hemen otomatik yanıt gönderir. Gösterilen fiyat örnektir.">
-          <div class="phone__bar"><i></i><b>Müşteri</b><small>çevrimiçi</small></div>
-          <div class="chat" id="chat">
-            <div class="msg msg--in" data-step="1">Merhaba, roll-up banner fiyatı nedir?</div>
-            <div class="typing" data-step="2"><i></i><i></i><i></i></div>
-            <div class="msg msg--out" data-step="3">Merhaba! Roll-up banner fiyatı <u>₺350</u> <i>(örnek)</i>. Ölçü ve adedi yazarsanız net teklifi hemen ileteyim.<small>Otomatik yanıt · hemen gönderildi</small></div>
+
+      <!-- ÜRÜN 1: WHATSAPP HIZLI YANIT SİSTEMİ -->
+      <div class="panel is-on" id="urun-yanit" role="tabpanel" aria-labelledby="tab-yanit" tabindex="0">
+        <div class="split">
+          <div>
+            <h3 class="pt rv"><span class="t-bold">WhatsApp</span><br><span class="t-thin">Hızlı Yanıt Sistemi</span></h3>
+            <p class="lead rv">Müşterinin WhatsApp'tan sorduğu fiyata, sizin fiyat listenizle yanıt veren bir sistem. Matbaa ve reklam işletmeleri için demo olarak kurdum; nasıl çalıştığını size gösterebilirim.</p>
+            <ul class="ticks rv">
+              <li>Sizin fiyat listenizle yanıt verir</li>
+              <li>Onay beklemeden, hemen otomatik yanıt gönderir</li>
+              <li>Müşteri beklemez, siz işinize bakarsınız</li>
+            </ul>
+            <div class="actions rv" style="margin-top:0">
+              <a class="btn btn--light" href="https://zihinselvi.github.io/fiyat-botu/" rel="noopener">Sistemi inceleyin</a>
+              <a class="btn btn--ghost" href="https://wa.me/905332218961?text=Merhaba%2C%20WhatsApp%20H%C4%B1zl%C4%B1%20Yan%C4%B1t%20Sistemi%20i%C3%A7in%20demo%20istiyorum." rel="noopener">Demo isteyin</a>
+            </div>
+          </div>
+          <div class="phonewrap rv">
+            <p class="phone__cap">Örnek akış</p>
+            <div class="phone" id="phone" role="img" aria-label="Örnek akış: müşteri fiyat sorar, sistem fiyat listesinden onay beklemeden hemen otomatik yanıt gönderir. Gösterilen fiyat örnektir.">
+              <div class="phone__bar"><i></i><b>Müşteri</b><small>çevrimiçi</small></div>
+              <div class="chat" id="chat">
+                <div class="msg msg--in" data-step="1">Merhaba, roll-up banner fiyatı nedir?</div>
+                <div class="typing" data-step="2"><i></i><i></i><i></i></div>
+                <div class="msg msg--out" data-step="3">Merhaba! Roll-up banner fiyatı <u>₺350</u> <i>(örnek)</i>. Ölçü ve adedi yazarsanız net teklifi hemen ileteyim.<small>Otomatik yanıt · hemen gönderildi</small></div>
+              </div>
+            </div>
+            <p class="phone__note">Gösterilen fiyat örnektir; gerçek fiyat sizin listenizden gelir.</p>
           </div>
         </div>
-        <p class="phone__note">Gösterilen fiyat örnektir; gerçek fiyat sizin listenizden gelir.</p>
+        <div class="cta">
+          <a class="btn btn--lg" href="https://wa.me/905332218961?text=Merhaba%2C%20WhatsApp%20H%C4%B1zl%C4%B1%20Yan%C4%B1t%20Sistemi%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." rel="noopener">WhatsApp ile yazın</a>
+          <a class="cta__n" href="https://wa.me/905332218961?text=Merhaba%2C%20WhatsApp%20H%C4%B1zl%C4%B1%20Yan%C4%B1t%20Sistemi%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." rel="noopener">+90 533 221 89 61</a>
+        </div>
+      </div>
+
+      <!-- ÜRÜN 2: EMLAKÇILAR İÇİN GERÇEK MÜŞTERİ HUNİ SİSTEMİ -->
+      <div class="panel" id="urun-emlak" role="tabpanel" aria-labelledby="tab-emlak" tabindex="0">
+        <h3 class="pt"><span class="t-thin">Emlakçılar için</span><br><span class="t-bold">Gerçek Müşteri Huni Sistemi</span></h3>
+        <p class="lead">Sattığımız şey yazılım değil; satış danışmanının önüne gelen ilgili alıcı ve randevudur. Reklamdan randevuya uzanan müşteri yolunu kurar, aylık işletiriz.</p>
+        <p class="who"><b>Kimler için?</b> Emlak ofisleri ve konut projesi satan inşaat ve proje firmaları için. En çok reklam bütçesi olan ve satış danışmanı çalıştıranlara uygundur.</p>
+
+        <div class="pblock">
+          <h4 class="sh">Çözdüğü sorunlar</h4>
+          <ul class="pairs">
+            <li class="pair">
+              <div class="pair__p"><span>Sorun</span><p>Reklamdan form dolduran kişiye geç dönülüyor.</p></div>
+              <div class="pair__s"><span>Çözüm</span><p>Müşteri WhatsApp'a açılan reklama tıklar, ilk mesajı o yazar. Sistem hemen cevap verir. İlk yanıt süresi ölçülür.</p></div>
+            </li>
+            <li class="pair">
+              <div class="pair__p"><span>Sorun</span><p>Danışman ilgisiz kişilerle vakit kaybediyor.</p></div>
+              <div class="pair__s"><span>Çözüm</span><p>Gelenler niyetlerine göre aşamalara ayrılır. Danışman yalnız ilgili adaya yönlenir.</p></div>
+            </li>
+            <li class="pair">
+              <div class="pair__p"><span>Sorun</span><p>Takip dağınık.</p></div>
+              <div class="pair__s"><span>Çözüm</span><p>Her aday bir takip tablosunda, bir aşamada durur. Takipsiz aday kalmaz.</p></div>
+            </li>
+            <li class="pair">
+              <div class="pair__p"><span>Sorun</span><p>Reklamın getirisi bilinmiyor.</p></div>
+              <div class="pair__s"><span>Çözüm</span><p>Aşama bazlı rapor hazırlanır. Randevu başına reklam maliyeti görünür.</p></div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="pblock">
+          <h4 class="sh">Nasıl işler?</h4>
+          <ol class="flow">
+            <li><b>Reklam</b><span>WhatsApp'a açılır</span></li>
+            <li><b>Sistem anında yazar</b><span>Ne aradığını sorar</span></li>
+            <li><b>Niyete göre aşama</b></li>
+            <li><b>Takip tablosuna kayıt</b></li>
+            <li><b>Randevu</b><span>Takvime işlenir</span></li>
+            <li><b>Satış danışmanı</b></li>
+            <li><b>Aylık rapor</b></li>
+          </ol>
+        </div>
+
+        <div class="pblock">
+          <h4 class="sh">Hizmet paketi</h4>
+          <ul class="pkgs">
+            <li class="pkg">
+              <h5>Pilot (30 gün)</h5>
+              <ul class="dots"><li>Tek proje</li><li>Tek reklam kanalı</li><li>Temel soru-cevap</li><li>Haftalık rapor</li></ul>
+            </li>
+            <li class="pkg">
+              <h5>Kurulum</h5>
+              <ul class="dots"><li>WhatsApp reklamı</li><li>Takip tablosu</li><li>Otomasyon akışı</li><li>WhatsApp hattı</li><li>Takvim</li><li>Danışman eğitimi</li></ul>
+            </li>
+            <li class="pkg">
+              <h5>Aylık işletme</h5>
+              <ul class="dots"><li>Reklam yönetimi</li><li>Yapay zekâ yanıtlarının iyileştirilmesi</li><li>Bakım</li><li>Aylık rapor</li></ul>
+            </li>
+          </ul>
+          <p class="pnote">Fiyat için bizimle iletişime geçin.</p>
+        </div>
+
+        <div class="pblock">
+          <h4 class="sh">Güven ilkeleri</h4>
+          <ul class="ticks ticks--2">
+            <li>Sistem yalnız onaylı proje bilgisinden cevap verir. Emin değilse danışmana devreder.</li>
+            <li>Yalnız proje konularını yanıtlar.</li>
+            <li>Satış vaadi yoktur: süreç ve ölçümler taahhüt edilir, satış garantisi verilmez.</li>
+            <li>Reklam bütçesi ve araç abonelikleri kendi hesabınızdan ödenir.</li>
+          </ul>
+        </div>
+
+        <div class="cta">
+          <a class="btn btn--lg" href="https://wa.me/905332218961?text=Merhaba%2C%20Emlak%C3%A7%C4%B1lar%20i%C3%A7in%20Ger%C3%A7ek%20M%C3%BC%C5%9Fteri%20Huni%20Sistemi%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." rel="noopener">WhatsApp ile yazın</a>
+          <a class="cta__n" href="https://wa.me/905332218961?text=Merhaba%2C%20Emlak%C3%A7%C4%B1lar%20i%C3%A7in%20Ger%C3%A7ek%20M%C3%BC%C5%9Fteri%20Huni%20Sistemi%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." rel="noopener">+90 533 221 89 61</a>
+        </div>
+      </div>
+
+      <!-- ÜRÜN 3: WEB TASARIM HİZMETİ -->
+      <div class="panel" id="urun-web" role="tabpanel" aria-labelledby="tab-web" tabindex="0">
+        <h3 class="pt"><span class="t-thin">Web</span> <span class="t-bold">Tasarım Hizmeti</span></h3>
+        <p class="lead">Orta ölçekli işletmeler ve esnaf için web sitesinin tasarımı, yapımı ve yayına alınması. Hazır bir site ile karşılaşırsınız; teknik işlerle uğraşmazsınız.</p>
+
+        <div class="pblock">
+          <h4 class="sh">İki seçenek</h4>
+          <div class="opts">
+            <div class="opt"><h5>Tek sayfa</h5><p>İşinizi tek sayfada anlatan web sitesi.</p></div>
+            <div class="opt"><h5>Çok sayfa</h5><p>İşinizi birden çok sayfada anlatan web sitesi.</p></div>
+          </div>
+          <p class="pnote">Kapsam ve süre için iletişime geçin. Fiyat için bizimle iletişime geçin.</p>
+        </div>
+
+        <div class="pblock">
+          <h4 class="sh">Süreç</h4>
+          <ol class="steps steps--in">
+            <li class="step"><h3>İhtiyaç görüşmesi</h3><p>İşinizi ve ne istediğinizi konuşuruz.</p></li>
+            <li class="step"><h3>Taslak</h3><p>Site taslağı hazırlanır.</p></li>
+            <li class="step"><h3>Onay</h3><p>Taslağı siz onaylarsınız.</p></li>
+            <li class="step"><h3>Yayına alma</h3><p>Onaydan sonra site yayına alınır.</p></li>
+          </ol>
+        </div>
+
+        <div class="cta">
+          <a class="btn btn--lg" href="https://wa.me/905332218961?text=Merhaba%2C%20web%20tasar%C4%B1m%20hizmeti%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." rel="noopener">WhatsApp ile yazın</a>
+          <a class="cta__n" href="https://wa.me/905332218961?text=Merhaba%2C%20web%20tasar%C4%B1m%20hizmeti%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." rel="noopener">+90 533 221 89 61</a>
+        </div>
       </div>
     </div>
   </section>

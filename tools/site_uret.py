@@ -9,6 +9,9 @@ def wa(msg): return f"https://wa.me/{NUM}?text={quote(msg, safe='')}"
 GENEL = wa("Merhaba, ZSDD sitesinden yazıyorum. Ücretsiz ön teşhis hakkında bilgi almak istiyorum.")
 TESHIS = wa("Merhaba, ücretsiz ön teşhis hakkında bilgi almak istiyorum.")
 DEMO = wa("Merhaba, WhatsApp Hızlı Yanıt Sistemi için demo istiyorum.")
+URUN_YANIT = wa("Merhaba, WhatsApp Hızlı Yanıt Sistemi hakkında bilgi almak istiyorum.")
+URUN_EMLAK = wa("Merhaba, Emlakçılar için Gerçek Müşteri Huni Sistemi hakkında bilgi almak istiyorum.")
+URUN_WEB = wa("Merhaba, web tasarım hizmeti hakkında bilgi almak istiyorum.")
 assert TESHIS == "https://wa.me/905332218961?text=Merhaba%2C%20%C3%BCcretsiz%20%C3%B6n%20te%C5%9Fhis%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.", TESHIS
 arcs = open("/tmp/claude-0/arcs.txt",encoding="utf8").read() if os.path.exists("/tmp/claude-0/arcs.txt") else None
 if arcs is None:
@@ -27,7 +30,7 @@ SV = {
 }
 SOSYAL = '<ul class="social" aria-label="Sosyal medya">' + "".join(icon(a,u,SV[a]) for a,u in (("LinkedIn",LINKEDIN),("Instagram",INSTAGRAM),("Facebook",FACEBOOK))) + '</ul>'
 out = (T.replace("{{ARCS}}", arcs)
-        .replace("{{WA_GENEL}}", GENEL).replace("{{WA_TESHIS}}", TESHIS).replace("{{WA_DEMO}}", DEMO).replace("{{SOSYAL}}", SOSYAL).replace("{{INSTAGRAM}}", INSTAGRAM).replace("{{FACEBOOK}}", FACEBOOK))
+        .replace("{{WA_GENEL}}", GENEL).replace("{{WA_TESHIS}}", TESHIS).replace("{{WA_DEMO}}", DEMO).replace("{{WA_URUN_YANIT}}", URUN_YANIT).replace("{{WA_URUN_EMLAK}}", URUN_EMLAK).replace("{{WA_URUN_WEB}}", URUN_WEB).replace("{{SOSYAL}}", SOSYAL).replace("{{INSTAGRAM}}", INSTAGRAM).replace("{{FACEBOOK}}", FACEBOOK))
 assert "{{" not in out
 open(os.path.join(R,"index.html"),"w",encoding="utf8").write(out)
 print("index.html", len(out), "bayt")

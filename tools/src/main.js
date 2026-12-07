@@ -124,6 +124,37 @@
   var band = $('.band__t');
   if (band) { var row = $('.band__row', band); var c = row.cloneNode(true); c.setAttribute('aria-hidden', 'true'); band.appendChild(c); }
 
+  /* ürün sekmeleri: ok tuşları, Home/End; adres #urun-… ya da eski #sistem ise ilgili ürün açılır */
+  (function () {
+    var tabs = $$('.tab'), panels = $$('.panel');
+    if (!tabs.length) return;
+    function show(i, focus) {
+      tabs.forEach(function (t, k) {
+        t.setAttribute('aria-selected', String(k === i));
+        t.tabIndex = k === i ? 0 : -1;
+        panels[k].classList.toggle('is-on', k === i);
+      });
+      if (focus) tabs[i].focus();
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { show(i, false); });
+      t.addEventListener('keydown', function (e) {
+        var keys = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 };
+        if (!(e.key in keys)) return;
+        e.preventDefault(); show((keys[e.key] + tabs.length) % tabs.length, true);
+      });
+    });
+    function fromHash() {
+      var h = location.hash.slice(1); if (h === 'sistem') h = 'urun-yanit';
+      var i = panels.map(function (p) { return p.id; }).indexOf(h);
+      if (i < 0) return;
+      show(i, false);
+      var s = $('#urunler'); if (s) s.scrollIntoView();
+    }
+    window.addEventListener('hashchange', fromHash);
+    fromHash();
+  })();
+
   /* WhatsApp örnek akışı */
   var chat = $('#chat');
   if (chat) {
