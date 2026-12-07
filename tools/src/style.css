@@ -188,7 +188,7 @@ html:not(.js) .tabs{display:none}
 @keyframes pin{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 html:not(.js) .panel+.panel{margin-top:120px}
 .pn{margin:0 0 14px;font-family:var(--display);font-size:clamp(40px,4vw,64px);line-height:1;font-variation-settings:"wght" 250,"wdth" 125;color:var(--am)}
-.tab__n{margin-right:10px;font-variant-numeric:tabular-nums;opacity:.7}
+.tab__n{margin-right:4px;font-variant-numeric:tabular-nums;opacity:.7}
 .pt{font-size:clamp(34px,5.6vw,84px);letter-spacing:-.025em;text-wrap:balance}
 .pblock{margin-top:72px}
 .sh{margin:0 0 28px;font-family:var(--display);font-size:clamp(26px,2.8vw,38px);line-height:1.05;font-variation-settings:"wght" 800,"wdth" 90}
